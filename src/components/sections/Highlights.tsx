@@ -1,26 +1,13 @@
 import { Title } from "../utilities/Title";
 import casaAbierta from "../../assets/images/anuncios/casa-abierta.jpeg";
 import corazonPorLaCasa from "../../assets/images/anuncios/corazonPorLaCasa.jpeg";
-import mejorIglesia from "../../assets/images/anuncios/unnamed.jpg";
+import navidad from "../../assets/images/anuncios/navidad.jpeg";
 import { IconCalendar } from "../icons/IconCalendar";
 import { IconMapPin } from "../icons/IconMapPin";
 import { IconTime } from "../icons/IconTime";
 import { IconChebron } from "../icons/IconChebron";
 
 export const HIGHLIGHTS: HighlightCardProps[] = [
-  {
-    title: "Intensivo Mejor Iglesia",
-    text: `Únete a nosotros en un espacio de crecimiento y liderazgo para impulsar el avance de Su Iglesia.
-Este evento exclusivo está diseñado para pastores, líderes y equipos que buscan fortalecer su liderazgo y trabajar juntos hacia un objetivo común.
-No te pierdas esta oportunidad única y totalmente sin costo.`,
-    imageSrc: mejorIglesia,
-    imageAlt: "Mejor Iglesia",
-    date: "Martes 10 de Noviembre de 2026",
-    hour: "19:30hs",
-    location: `Hotel Brizo, Salón Quebrada - Belgrano y 25 de Mayo, Salta`,
-    link: "https://docs.google.com/forms/d/e/1FAIpQLSer8VByNsrQ9HbEUH30cJ1qPXL3GPuIUMxM7qFPy9AF4nxyjA/viewform",
-    endDate: "2026-11-10",
-  },
   {
     title: "Corazón por la Casa",
     text: `Nuestra ofrenda Corazón por la Casa es una ofrenda anual que está por encima y más allá de nuestros diezmos y ofrendas habituales. A medida que entramos en una nueva era, estamos entusiasmados de continuar construyendo la misión de nuestra iglesia.`,
@@ -31,6 +18,17 @@ No te pierdas esta oportunidad única y totalmente sin costo.`,
     location: `Hotel Brizo, Salón Quebrada - Belgrano y 25 de Mayo, Salta`,
     link: "",
     endDate: "2026-11-29",
+  },
+  {
+    title: "Experiencia Navidad",
+    text: `Un espacio para compartir la Navidad con nuestra iglesia. Esperamos que te sientas en casa y te sientas invitado a participar en este momento especial.`,
+    imageSrc: navidad,
+    imageAlt: "Experiencia Navidad",
+    date: "Domingo 20 de Diciembre de 2026",
+    hour: "10:30hs",
+    location: `Teatro de la fundación - Gral. Güemes 434 • Salta`,
+    link: "",
+    endDate: "2026-12-21",
   },
   {
     title: "Casa Abierta 2027",
