@@ -27,7 +27,7 @@ export const HIGHLIGHTS: HighlightCardProps[] = [
     date: "Domingo 20 de Diciembre de 2026",
     hour: "10:30hs",
     location: `Teatro de la fundación - Gral. Güemes 434 • Salta`,
-    link: "",
+    link: "https://experienciacondios.online/entradas-navidad",
     endDate: "2026-12-21",
   },
   {
