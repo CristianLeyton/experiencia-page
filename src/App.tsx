@@ -6,12 +6,14 @@ import { Footer } from "./components/sections/Footer.tsx";
 import {Routes, Route} from "react-router";
 import { ServicesPage } from "./components/pages/ServicesPage.tsx";
 import { ScrollToHash } from "./components/utilities/ScrollToHash.tsx";
+import { AnnouncementModal } from "./components/utilities/AnnouncementModal.tsx";
 
 function App() {
   return (
     <>
       <ScrollToHash />
       <Header />
+      <AnnouncementModal />
       <Routes>
         <Route path="/" element={<HomePage />} />
         <Route path="*" element={<NotFoundPage />} />

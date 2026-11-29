@@ -5,6 +5,11 @@
 @theme {
     --color-primary: #121212;
     --color-secondary: #f2f2f2;
+    /* Paleta del modal de anuncio destacado, tomada del flyer de Navidad */
+    --color-noche: #15113a;
+    --color-noche-profundo: #0b0920;
+    --color-dorado: #f1c97b;
+    --color-crema: #f6efe2;
 }
 
 body, html, * {

@@ -6,6 +6,10 @@ import { IconCalendar } from "../icons/IconCalendar";
 import { IconMapPin } from "../icons/IconMapPin";
 import { IconTime } from "../icons/IconTime";
 import { IconChebron } from "../icons/IconChebron";
+import {
+  isHighlightActive,
+  type HighlightCardProps,
+} from "../../utils/highlights";
 
 export const HIGHLIGHTS: HighlightCardProps[] = [
   {
@@ -29,6 +33,7 @@ export const HIGHLIGHTS: HighlightCardProps[] = [
     location: `Teatro de la fundación - Gral. Güemes 434 • Salta`,
     link: "https://experienciacondios.online/entradas-navidad",
     endDate: "2026-12-21",
+    modal: true,
   },
   {
     title: "Casa Abierta 2027",
@@ -45,18 +50,6 @@ export const HIGHLIGHTS: HighlightCardProps[] = [
 
 /* Dejarlo vacío este array para no mostrar nada en la sección de anuncios */
 /*  export const HIGHLIGHTS: HighlightCardProps[] = [];  */
-
-type HighlightCardProps = {
-  title: string;
-  text: string;
-  imageSrc: string;
-  imageAlt: string;
-  date: string;
-  hour?: string;
-  location: string;
-  link?: string;
-  endDate?: string | null;
-};
 
 function HighlightCard({
   title,
@@ -148,23 +141,21 @@ export function Highlights() {
           </p>
         </div>
         <section className="flex items-center flex-wrap justify-center gap-6 py-6">
-          {HIGHLIGHTS.filter(
-            (highlight) =>
-              highlight.endDate === null ||
-              new Date(highlight.endDate!) > new Date(),
-          ).map((highlight) => (
-            <HighlightCard
-              key={highlight.title}
-              title={highlight.title}
-              text={highlight.text}
-              imageSrc={highlight.imageSrc}
-              imageAlt={highlight.imageAlt}
-              date={highlight.date || ""}
-              hour={highlight.hour || ""}
-              location={highlight.location || ""}
-              link={highlight.link || ""}
-            />
-          ))}
+          {HIGHLIGHTS.filter((highlight) => isHighlightActive(highlight)).map(
+            (highlight) => (
+              <HighlightCard
+                key={highlight.title}
+                title={highlight.title}
+                text={highlight.text}
+                imageSrc={highlight.imageSrc}
+                imageAlt={highlight.imageAlt}
+                date={highlight.date || ""}
+                hour={highlight.hour || ""}
+                location={highlight.location || ""}
+                link={highlight.link || ""}
+              />
+            ),
+          )}
         </section>
       </div>
     </section>
