@@ -1,7 +1,7 @@
 import { Title } from "../utilities/Title";
 import casaAbierta from "../../assets/images/anuncios/casa-abierta.jpeg";
 import corazonPorLaCasa from "../../assets/images/anuncios/corazonPorLaCasa.jpeg";
-import navidad from "../../assets/images/anuncios/navidad.jpeg";
+import navidad from "../../assets/images/anuncios/navidad-regalo.jpg";
 import { IconCalendar } from "../icons/IconCalendar";
 import { IconMapPin } from "../icons/IconMapPin";
 import { IconTime } from "../icons/IconTime";
@@ -25,11 +25,11 @@ export const HIGHLIGHTS: HighlightCardProps[] = [
   },
   {
     title: "Experiencia Navidad",
-    text: `Un espacio para compartir la Navidad con nuestra iglesia. Esperamos que te sientas en casa y te sientas invitado a participar en este momento especial.`,
+    text: `Hace más de dos mil años llegó el regalo que cambió todo. Esta Navidad lo celebramos juntos con música en vivo y teatro: vení con tu familia y tus amigos, y dejate sorprender otra vez por la historia que sigue transformando vidas.`,
     imageSrc: navidad,
-    imageAlt: "Experiencia Navidad",
+    imageAlt: "Experiencia Navidad: el regalo que cambió todo",
     date: "Domingo 20 de Diciembre de 2026",
-    hour: "10:30hs",
+    hour: "10:00hs",
     location: `Teatro de la fundación - Gral. Güemes 434 • Salta`,
     link: "https://experienciacondios.online/entradas-navidad",
     endDate: "2026-12-21",

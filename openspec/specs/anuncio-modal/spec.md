@@ -124,8 +124,8 @@ Si el visitante tiene activada la preferencia de reducir movimiento, el modal SH
 - **THEN** aparece sin animación de entrada
 
 ### Requirement: Apariencia consistente
-El modal SHALL verse por encima de todo el contenido del sitio, incluido el header fijo, y SHALL mantener la estética azul noche y dorado del flyer tanto en modo claro como en modo oscuro.
+El modal SHALL verse por encima de todo el contenido del sitio, incluido el header fijo, y SHALL adoptar la estética del flyer del anuncio (paleta, tipografía y ornamentos), igual en modo claro y en modo oscuro.
 
 #### Scenario: Modo claro y oscuro
 - **WHEN** el modal se abre con el sitio en modo claro y luego en modo oscuro
-- **THEN** en ambos casos el modal tiene la misma estética azul noche y dorado y cubre el header
+- **THEN** en ambos casos el modal tiene la misma estética del flyer y cubre el header

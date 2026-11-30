@@ -5,11 +5,14 @@
 @theme {
     --color-primary: #121212;
     --color-secondary: #f2f2f2;
-    /* Paleta del modal de anuncio destacado, tomada del flyer de Navidad */
-    --color-noche: #15113a;
-    --color-noche-profundo: #0b0920;
-    --color-dorado: #f1c97b;
-    --color-crema: #f6efe2;
+    /* Paleta del modal de anuncio destacado, tomada del flyer "El regalo que cambió todo" */
+    --color-musgo: #1d1e12;
+    --color-musgo-profundo: #0d0e08;
+    --color-marfil: #f6e6c2;
+    --color-oro: #f3dcaa;
+    --color-ambar: #d9b26f;
+    --color-tinta: #2b2611;
+    --font-cormorant: "Cormorant Garamond", Georgia, serif;
 }
 
 body, html, * {
